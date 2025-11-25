@@ -1,0 +1,18 @@
+1. val file = File(
+            context.getExternalFilesDir(fileHelper.getPicturesFolder()),
+            name
+        )
+    file.parentFile?.mkdirs()
+    file.createNewFile()
+        return FileInfo(
+            fileHelper.getUriFromFile(file),
+            file,
+            name,
+            fileHelper.getPicturesFolder(),
+            "image/jpeg"
+        )
+
+2.URI adalah string unik yang mengidentifikasi sesuatu, contohnya seperti file. Bentuknya mirip seperti path file
+tetapi bukan path aslinya.
+
+relativePath adalah lokasi folder tempat file akan disimpan di MediaStore.
